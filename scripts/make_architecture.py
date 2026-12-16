@@ -52,7 +52,7 @@ def arrow(ax, a, b):
 
 
 def main():
-    fig = plt.figure(figsize=(12, 12), dpi=100)
+    fig = plt.figure(figsize=(12, 12), dpi=200)
     ax = fig.add_axes([0, 0, 1, 1]); ax.set_xlim(0, 120); ax.set_ylim(0, 120); ax.axis("off")
     ax.text(6, 112.5, "FoodLoop platform architecture", fontsize=30, fontweight="bold", color=INK)
     ax.text(6, 107.6, "How partner data becomes a routing decision for every batch of produce", fontsize=14.5, color=MUTED)
