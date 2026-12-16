@@ -8,6 +8,12 @@ I worked on FoodLoop with four teammates (Akhil, Mandar, Moksh and Samradni) and
 
 > FoodLoop is a concept project. The plan is a real plan, but the delivery and pilot figures are a worked scenario we built to practise closeout and control. They are not results from a live pilot.
 
+## Planned architecture
+
+Partner data comes in by CSV or API, passes through a validation and cleansing pipeline, and feeds three modules: the batch tracker, the shelf life and routing engine, and the dashboard with alerts.
+
+![Planned FoodLoop platform architecture](images/architecture.png)
+
 ## What I learnt and practised
 
 - Turning a scope statement into a work breakdown structure where every requirement, owner, risk and dollar traces back to a work package
@@ -52,6 +58,7 @@ The workbooks and slides open as they are. To rebuild the charts:
 ```bash
 pip install -r requirements.txt
 python scripts/make_charts.py
+python scripts/make_architecture.py
 ```
 
 The script reads the activity list from the planning workbook, runs its own forward and backward pass, and writes two charts to `images/`. It also prints the early start, early finish and float for each activity so you can check them against the Schedule sheet.
